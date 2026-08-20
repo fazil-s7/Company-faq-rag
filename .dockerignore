@@ -1,0 +1,14 @@
+__pycache__
+.pytest_cache
+.git
+.venv
+venv
+.env
+.DS_Store
+*.pyc
+*.pyo
+node_modules
+
+# Exclude local data and vector databases to prevent bloating the Docker image
+data/
+chroma_db/
